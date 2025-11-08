@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    border: none;
+}
+
+input {
+    outline: none;
+}
+
+body {
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+.calc {
+    background-color: #333;
+    width: 342px;
+    height: 305px;
+    padding: 12px;
+    border-radius: 5px;
+    margin: 0 auto;
+    border-bottom: 3px solid #1c1c1c;
+}
+
+.btn-control {
+    display: flex;
+}
+
+.calc__accaunt {
+    background-color: #7ea8ba;
+    border-top: 3px solid #658695;
+    width: 230px;
+    height: 50px;
+    border-radius: 5px;
+    margin: 3px 0 0 7px;
+    text-align: right;
+    padding: 0 5px 25px 0;
+    pointer-events: none;
+}
+
+.form__group {
+    height: 60px;
+}
+
+.calc__result {
+    font-size: 22px;
+    position: relative;
+    top: -30px;
+    right: 29px;
+    background-color: transparent;
+    text-align: right;
+    pointer-events: none;
+}
+
+.btn {
+    cursor: pointer;
+    margin: 3px;
+    width: 70px;
+    height: 50px;
+    font-size: 20px;
+    top: 3px;
+    border: none;
+    border-radius: 5px;
+    border-bottom: 3px solid #74a6bb;
+    background-color: #fff;
+    transition: all .1s;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn__red {
+    background-color: #fd9ea9;
+    border-bottom: 3px solid #fd7a89;
+    color: #fefafa;
+}
+
+.btn__green {
+    background-color: #f1ff98;
+    border-bottom: 3px solid #9da858;
+}
+
+.btn__signs {
+    background-color: #fff0f5;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <div class="calc">
+
+        <div class="btn-control">
+            <div class="btn__reset-control">
+                <button onclick="reset('')" class="btn btn__red btn__reset js--btn--reset">C</button>
+            </div>
+            <div class="form__group">
+                <input class="form__control calc__accaunt" type="text" placeholder="0,00" readonly>
+                <input class="form__control calc__result" type="text" placeholder="0,00" readonly>
+            </div>
+            
+        </div>
+        <div class="calc__body">
+            <button onclick="input('7')" class="btn btn__white js--btn--add--res">7</button>
+            <button onclick="input('8')" class="btn btn__white js--btn--add--res">8</button>
+            <button onclick="input('9')" class="btn btn__white js--btn--add--res">9</button>
+            <button onclick="input('+')" class="btn btn__signs btn__warning js--btn--add--res">+</button>
+            <button onclick="input('4')" class="btn btn__white js--btn--add--res">4</button>
+            <button onclick="input('5')" class="btn btn__white js--btn--add--res">5</button>
+            <button onclick="input('6')" class="btn btn__white js--btn--add--res">6</button>
+            <button onclick="input('-')" class="btn btn__signs btn__warning js--btn--add--res">-</button>
+            <button onclick="input('1')" class="btn btn__white js--btn--add--res">1</button>
+            <button onclick="input('2')" class="btn btn__white js--btn--add--res">2</button>
+            <button onclick="input('3')" class="btn btn__white js--btn--add--res">3</button>
+            <button onclick="input('/')" class="btn btn__signs btn__warning js--btn--add--res">/</button>
+            <button onclick="input('0')" class="btn btn__white js--btn--add--res">0</button>
+            <button onclick="input('.')" class="btn btn__white js--btn--add--res">.</button>
+            <button onclick="result('')" class="btn btn__green btn__warning js--btn--calc">=</button>
+            <button onclick="input('*')" class="btn btn__signs js--btn--add--res">*</button>
+        </div>
+    </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
